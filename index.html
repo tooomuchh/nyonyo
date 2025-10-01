@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>USSSSSSSS</title>
+  <link rel="stylesheet" href="nyonu.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>RANDOMIZER</h1>
+    
+    <div class="display-area" id="display-area"></div>
+
+    <p id="quote" class="quote">Click below to see a memory ✨</p>
+    
+    <button onclick="showRandom()" class="show-btn">CLICK HERE BABSIE</button>
+  </div>
+
+  <!-- Random Facts Button in bottom-right corner -->
+  <button id="facts-btn" class="facts-btn">EHMMMMMMMMM</button>
+
+  <!-- Container for the facts list (hidden by default) -->
+  <div id="facts-list" style="display:none;">
+    <ol id="facts-ol"></ol>
+  </div>
+
+  <script src="baby.js"></script>
+  <script>
+    // JS for the Random Facts button
+    const factsBtn = document.getElementById("facts-btn");
+    const factsList = document.getElementById("facts-list");
+    const factsOl = document.getElementById("facts-ol");
+
+    const facts = [
+      "(1)actually the emojis  are not accurate when coded , so wo words use krliye uski jgh hehe ",
+      "(2)the no of images used is 41 since 31/10 anddddd 31+10 is heheeeee",
+      "(3)i initially thought ki 31 images and 10 clips use kru but browser clips support hi nahi kr rha tha (sorry)",
+      "(4) hey and dont think jo use nahi ki wo kharab ya kuch , all are PRECIOUS",
+      "(5)its not muchhh but hehee havent coded in a while",
+      "(6)used a lot of CHATGPT help ngl (error bta rha tha )",
+      "(7)ehmm random hai sequence to repeat ho skti images",
+      "(8)aur to kya i lovee youuuu much babsieeee (heheeee)",
+      "(9)ig i used 'hehe' a lot don't mind piliz"
+    ];
+
+    factsBtn.addEventListener("click", () => {
+      // Clear previous list
+      factsOl.innerHTML = "";
+
+      // Add each fact as a list item
+      facts.forEach((fact) => {
+        const li = document.createElement("li");
+        li.textContent = fact;
+        factsOl.appendChild(li);
+      });
+
+      // Show the facts container
+      factsList.style.display = "block";
+    });
+  </script>
+</body>
+</html>
+
